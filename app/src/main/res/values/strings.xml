@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">GraphMotion AI</string>
+    <string name="presets_top_bar_button">Presets</string>
+    <string name="presets_top_bar_desc">Open famous mathematical curve presets</string>
+    <string name="presets_section_title">Famous Curves</string>
+    <string name="presets_section_subtitle">Tap any curve to load &amp; animate</string>
+    <string name="presets_browse_all">All (%1$d)</string>
+    <string name="presets_sheet_title">Famous Mathematical Curves</string>
+    <string name="presets_sheet_subtitle">Parametric curves, polar roses &amp; RK4 chaotic attractors</string>
+    <string name="presets_close_desc">Close presets gallery</string>
+    <string name="presets_animate_curve_desc">Load and animate %1$s</string>
+    <string name="presets_action_animate">Animate</string>
+    <string name="presets_action_replay">Replay</string>
+</resources>

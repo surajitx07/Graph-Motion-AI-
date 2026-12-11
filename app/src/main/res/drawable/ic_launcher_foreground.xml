@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Axes -->
+    <path
+        android:pathData="M24,54 L84,54"
+        android:strokeWidth="2"
+        android:strokeColor="#475569"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,24 L54,84"
+        android:strokeWidth="2"
+        android:strokeColor="#475569"
+        android:strokeLineCap="round" />
+    
+    <!-- Glow behind curve -->
+    <path
+        android:pathData="M26,72 C36,72 42,34 54,34 C66,34 72,72 82,42"
+        android:strokeWidth="8"
+        android:strokeColor="#3338BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Vibrant Animated Math Curve -->
+    <path
+        android:pathData="M26,72 C36,72 42,34 54,34 C66,34 72,72 82,42"
+        android:strokeWidth="3.5"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Secondary Harmonic Curve -->
+    <path
+        android:pathData="M26,44 C38,68 48,68 58,48 C68,28 76,46 82,68"
+        android:strokeWidth="2.5"
+        android:strokeColor="#A855F7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Animated Pen/Drawing Head Glowing Node -->
+    <path
+        android:pathData="M82,42 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#F43F5E" />
+    <path
+        android:pathData="M82,42 m-2.5,0 a2.5,2.5 0 1,0 5,0 a2.5,2.5 0 1,0 -5,0"
+        android:fillColor="#FFFFFF" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "GraphMotion AI",
+  "description": "AI-Powered Animated Mathematical Graphing App with progressive curve drawing and natural language interpretation",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
